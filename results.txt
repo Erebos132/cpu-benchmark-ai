@@ -1,0 +1,26 @@
+power:
+Benchmark                      |         Ops/sec |        Rel
+-----------------------------------------------------------------
+Single Core                    |    750274000.00 |       1.00x
+Multi Core (1 threads)         |    616501000.00 |       0.82x
+Multi Core (4 threads)         |   2106260000.00 |       2.81x
+Multi Core (8 threads)         |   2963120000.00 |       3.95x
+Memory                         |    204308480.00 |       0.27x
+
+battery:
+Benchmark                      |         Ops/sec |        Rel
+-----------------------------------------------------------------
+Single Core                    |    214259000.00 |       1.00x
+Multi Core (1 threads)         |    192124000.00 |       0.90x
+Multi Core (4 threads)         |    488124000.00 |       2.28x
+Multi Core (8 threads)         |    634872000.00 |       2.96x
+Memory                         |     81428480.00 |       0.38x
+
+tv:
+Benchmark                      |         Ops/sec |        Rel
+-----------------------------------------------------------------
+Single Core                    |    207199000.00 |       1.00x
+Multi Core (1 threads)         |    144043000.00 |       0.70x
+Multi Core (2 threads)         |    296502000.00 |       1.43x
+Multi Core (4 threads)         |    396196000.00 |       1.91x
+Memory                         |     26869760.00 |       0.13x

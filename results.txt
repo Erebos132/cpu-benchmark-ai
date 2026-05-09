@@ -24,3 +24,23 @@ Multi Core (1 threads)         |    144043000.00 |       0.70x
 Multi Core (2 threads)         |    296502000.00 |       1.43x
 Multi Core (4 threads)         |    396196000.00 |       1.91x
 Memory                         |     26869760.00 |       0.13x
+
+rtx-laptop power: 
+Running CPU Benchmarks...
+
+Benchmark                      |         Ops/sec |        Rel
+-----------------------------------------------------------------
+Single Core                    |    618521000.00 |       1.00x
+Multi Core (1 threads)         |    535864000.00 |       0.87x
+Multi Core (8 threads)         |   3563688000.00 |       5.76x
+Multi Core (16 threads)        |   5545296000.00 |       8.97x
+Memory                         |    253460480.00 |       0.41x
+
+rtx-laptop battery:
+Benchmark                      |         Ops/sec |        Rel
+-----------------------------------------------------------------
+Single Core                    |    217109000.00 |       1.00x
+Multi Core (1 threads)         |    185420000.00 |       0.85x
+Multi Core (8 threads)         |   1303704000.00 |       6.00x
+Multi Core (16 threads)        |   2045568000.00 |       9.42x
+Memory                         |    123699200.00 |       0.57x
